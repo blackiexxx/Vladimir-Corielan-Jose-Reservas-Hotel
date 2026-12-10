@@ -48,3 +48,8 @@ App de escritorio en Windows Forms (`frmReservas`) para el Hotel Brisas del Este
 
 <img width="1322" height="663" alt="image" src="https://github.com/user-attachments/assets/d297b54b-50dd-4cb9-8821-047150f0b94d" />
 
+### Confirmación de la gerencia  si pasa de mas de 15 noches de estadía 
+
+<img width="1181" height="616" alt="image" src="https://github.com/user-attachments/assets/acbafded-6cb2-43ad-8dda-d27b34843bec" />
+
+
